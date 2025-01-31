@@ -1,0 +1,1 @@
+[Project Proposal](https://github.com/DarianHamel/Full-Stack-Flush/blob/main/Documents/proposal.md)
