@@ -1,0 +1,1 @@
+[Architecture Diagram](https://github.com/DarianHamel/Full-Stack-Flush/blob/main/Documents/architecture.md)
