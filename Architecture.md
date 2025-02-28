@@ -1,1 +1,1 @@
-### Check out our System Architecture [here](https://github.com/DarianHamel/Full-Stack-Flush/main/Documents/architecture.md).
+### Check out our System Architecture [here](https://github.com/DarianHamel/Full-Stack-Flush/blob/dev/Documents/architecture.md).
