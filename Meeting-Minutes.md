@@ -1,1 +1,21 @@
-[Meeting Minutes](https://github.com/DarianHamel/Full-Stack-Flush/tree/main/Documents/Meeting%20Minutes)
+## Sprint 1
+
+| Date | Start Time |
+|---|---|
+| [January 19, 2025](https://github.com/DarianHamel/Full-Stack-Flush/blob/main/Documents/Meeting%20Minutes/Meeting%20Minutes%20Jan%2019%2C%202025.md) | 3:15 pm |
+| [January 22, 2025](https://github.com/DarianHamel/Full-Stack-Flush/blob/main/Documents/Meeting%20Minutes/Meeting%20Minutes%20Jan%2022%2C%202025.md) | 8:30 pm |
+| [January 26, 2025](https://github.com/DarianHamel/Full-Stack-Flush/blob/main/Documents/Meeting%20Minutes/Meeting%20Minutes%20Jan%2026%2C%202025.md) | 12:00 pm | 
+| [January 28, 2025](https://github.com/DarianHamel/Full-Stack-Flush/blob/main/Documents/Meeting%20Minutes/Meeting%20Minutes%20Jan%2028%2C%202025.md) | 8:00 pm | 
+| [January 31, 2025](https://github.com/DarianHamel/Full-Stack-Flush/blob/main/Documents/Meeting%20Minutes/Meeting%20Minutes%20Jan%2031%2C%202025.md) | 3:00 pm | 
+
+## Sprint 2
+
+| Date | Start Time |
+|---|---|
+| [February 2, 2025](https://github.com/DarianHamel/Full-Stack-Flush/blob/main/Documents/Meeting%20Minutes/Meeting%20Minutes%20Feb%202%2C%202025.md) | 12:00 pm |
+| [February 4, 2025](https://github.com/DarianHamel/Full-Stack-Flush/blob/main/Documents/Meeting%20Minutes/Meeting%20Minutes%20Feb%204%2C%202025.md) | 6:30 pm | 
+| [February 6, 2025](https://github.com/DarianHamel/Full-Stack-Flush/blob/main/Documents/Meeting%20Minutes/Meeting%20Minutes%20Feb%206%2C%202025.md) | 8:00 pm | 
+| [February 9, 2025](https://github.com/DarianHamel/Full-Stack-Flush/blob/main/Documents/Meeting%20Minutes/Meeting%20Minutes%20Feb%209%2C%202025.md) | 12:00 pm | 
+| [February 11, 2025](https://github.com/DarianHamel/Full-Stack-Flush/blob/main/Documents/Meeting%20Minutes/Meeting%20Minutes%20Feb%2011%2C%202025.md) | 8:00 pm |
+| [February 24, 2025](https://github.com/DarianHamel/Full-Stack-Flush/blob/main/Documents/Meeting%20Minutes/Meeting%20Minutes%20Feb%2024%2C%202025.md) | 6:00 pm | 
+| [February 26, 2025](https://github.com/DarianHamel/Full-Stack-Flush/blob/main/Documents/Meeting%20Minutes/Meeting%20Minutes%20Feb%2026%2C%202025.md) | 6:30 pm | 
