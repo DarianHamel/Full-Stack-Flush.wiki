@@ -19,3 +19,10 @@
 | [February 11, 2025](https://github.com/DarianHamel/Full-Stack-Flush/blob/main/Documents/Meeting%20Minutes/Meeting%20Minutes%20Feb%2011%2C%202025.md) | 8:00 pm |
 | [February 24, 2025](https://github.com/DarianHamel/Full-Stack-Flush/blob/main/Documents/Meeting%20Minutes/Meeting%20Minutes%20Feb%2024%2C%202025.md) | 6:00 pm | 
 | [February 26, 2025](https://github.com/DarianHamel/Full-Stack-Flush/blob/main/Documents/Meeting%20Minutes/Meeting%20Minutes%20Feb%2026%2C%202025.md) | 6:30 pm | 
+
+## Sprint 3
+
+| Date | Start Time |
+|---|---|
+| [March 7, 2025](https://github.com/DarianHamel/Full-Stack-Flush/blob/main/Documents/Meeting%20Minutes/Meeting%20Minutes%20March%207%2C%202025.md) | 6:30 pm |
+| [March 10, 2025](https://github.com/DarianHamel/Full-Stack-Flush/blob/main/Documents/Meeting%20Minutes/Meeting%20Minutes%20Mar%2010%2C%202025.md) | 7:30 pm | 
