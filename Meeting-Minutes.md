@@ -27,3 +27,4 @@
 | [March 7, 2025](https://github.com/DarianHamel/Full-Stack-Flush/blob/main/Documents/Meeting%20Minutes/Meeting%20Minutes%20March%207%2C%202025.md) | 6:30 pm |
 | [March 10, 2025](https://github.com/DarianHamel/Full-Stack-Flush/blob/main/Documents/Meeting%20Minutes/Meeting%20Minutes%20Mar%2010%2C%202025.md) | 7:30 pm | 
 | [March 15, 2025](https://github.com/DarianHamel/Full-Stack-Flush/blob/main/Documents/Meeting%20Minutes/Meeting%20Minutes%20March%2015%2C%202025.md) | 6:00 pm | 
+| [March 19, 2025](https://github.com/DarianHamel/Full-Stack-Flush/blob/main/Documents/Meeting%20Minutes/Meeting%20Minutes%20Mar%2019%2C%202025.md) | 7:30 pm | 
