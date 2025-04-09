@@ -31,5 +31,7 @@
 
 ## Sprint 4
 
+| Date | Start Time |
+|---|---|
 | [March 24, 2025](https://github.com/DarianHamel/Full-Stack-Flush/blob/main/Documents/Meeting%20Minutes/Meeting%20Minutes%20Mar%2024%2C%202025.md) | 7:00 pm | 
 | [March 25, 2025](https://github.com/DarianHamel/Full-Stack-Flush/blob/main/Documents/Meeting%20Minutes/Meeting%20Minutes%20Mar%2025%2C%202025.md) | 8:00 pm | 
